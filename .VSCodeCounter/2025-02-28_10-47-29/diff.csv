@@ -1,0 +1,8 @@
+"filename", "language", "Solidity", "comment", "blank", "total"
+"c:\Users\tmcol\Source\bifkn314\contracts\ApexPremier\ApexPremier.sol", "Solidity", 60, 364, 19, 443
+"c:\Users\tmcol\Source\bifkn314\contracts\ApexPremier\ApexPremierAccess.sol", "Solidity", 0, 10, 0, 10
+"c:\Users\tmcol\Source\bifkn314\contracts\ApexPremier\ApexPremierFactory.sol", "Solidity", -2, 53, 0, 51
+"c:\Users\tmcol\Source\bifkn314\contracts\ApexPremier\libraries\ApexPremierErrors.sol", "Solidity", 45, 8, 9, 62
+"c:\Users\tmcol\Source\bifkn314\contracts\ApexPremier\libraries\ApexPremierEvents.sol", "Solidity", 75, 1, 3, 79
+"c:\Users\tmcol\Source\bifkn314\contracts\ApexPremier\libraries\ApexPremierTypes.sol", "Solidity", 58, 1, 9, 68
+"Total", "-", 236, 437, 40, 713

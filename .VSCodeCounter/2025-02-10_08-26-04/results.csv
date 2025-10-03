@@ -1,0 +1,12 @@
+"filename", "language", "Solidity", "comment", "blank", "total"
+"c:\Users\tmcol\Source\bifkn314\contracts\ApexPremier\ApexPremier.sol", "Solidity", 786, 82, 166, 1034
+"c:\Users\tmcol\Source\bifkn314\contracts\ApexPremier\ApexPremierAccess.sol", "Solidity", 12, 1, 5, 18
+"c:\Users\tmcol\Source\bifkn314\contracts\ApexPremier\ApexPremierDistributor.sol", "Solidity", 206, 64, 44, 314
+"c:\Users\tmcol\Source\bifkn314\contracts\ApexPremier\ApexPremierFactory.sol", "Solidity", 173, 6, 31, 210
+"c:\Users\tmcol\Source\bifkn314\contracts\ApexPremier\ApexPremierLiquidityManager.sol", "Solidity", 394, 126, 61, 581
+"c:\Users\tmcol\Source\bifkn314\contracts\ApexPremier\ApexPremierVesting.sol", "Solidity", 135, 3, 33, 171
+"c:\Users\tmcol\Source\bifkn314\contracts\ApexPremier\interfaces\IApexPremierAccess.sol", "Solidity", 4, 1, 2, 7
+"c:\Users\tmcol\Source\bifkn314\contracts\ApexPremier\interfaces\IApexPremierDistributor.sol", "Solidity", 15, 1, 8, 24
+"c:\Users\tmcol\Source\bifkn314\contracts\ApexPremier\interfaces\IApexPremierVesting.sol", "Solidity", 5, 1, 3, 9
+"c:\Users\tmcol\Source\bifkn314\contracts\ApexPremier\libraries\ApexPremierLibrary.sol", "Solidity", 16, 4, 4, 24
+"Total", "-", 1746, 289, 357, 2392

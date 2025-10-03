@@ -1,0 +1,33 @@
+Date : 2025-02-28 10:47:29
+Directory : c:\Users\tmcol\Source\bifkn314\contracts
+Total : 6 files,  236 codes, 437 comments, 40 blanks, all 713 lines
+
+Languages
++----------+------------+------------+------------+------------+------------+
+| language | files      | code       | comment    | blank      | total      |
++----------+------------+------------+------------+------------+------------+
+| Solidity |          6 |        236 |        437 |         40 |        713 |
++----------+------------+------------+------------+------------+------------+
+
+Directories
++--------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                                 | files      | code       | comment    | blank      | total      |
++--------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                                    |          6 |        236 |        437 |         40 |        713 |
+| ApexPremier                                                                          |          6 |        236 |        437 |         40 |        713 |
+| ApexPremier (Files)                                                                  |          3 |         58 |        427 |         19 |        504 |
+| ApexPremier\libraries                                                                |          3 |        178 |         10 |         21 |        209 |
++--------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++--------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+
+| filename                                                                             | language | code       | comment    | blank      | total      |
++--------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+
+| c:\Users\tmcol\Source\bifkn314\contracts\ApexPremier\ApexPremier.sol                 | Solidity |         60 |        364 |         19 |        443 |
+| c:\Users\tmcol\Source\bifkn314\contracts\ApexPremier\ApexPremierAccess.sol           | Solidity |          0 |         10 |          0 |         10 |
+| c:\Users\tmcol\Source\bifkn314\contracts\ApexPremier\ApexPremierFactory.sol          | Solidity |         -2 |         53 |          0 |         51 |
+| c:\Users\tmcol\Source\bifkn314\contracts\ApexPremier\libraries\ApexPremierErrors.sol | Solidity |         45 |          8 |          9 |         62 |
+| c:\Users\tmcol\Source\bifkn314\contracts\ApexPremier\libraries\ApexPremierEvents.sol | Solidity |         75 |          1 |          3 |         79 |
+| c:\Users\tmcol\Source\bifkn314\contracts\ApexPremier\libraries\ApexPremierTypes.sol  | Solidity |         58 |          1 |          9 |         68 |
+| Total                                                                                |          |        236 |        437 |         40 |        713 |
++--------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+
